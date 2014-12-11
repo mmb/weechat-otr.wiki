@@ -5,3 +5,5 @@ Welcome to the weechat-otr wiki!
 [[Frequently Asked Questions]]
 
 [[Creating a new release]]
+
+[[Users that will help you test OTR]]
