@@ -3,7 +3,7 @@ weechat-otr 1.3.0
 | Client | Protocol | Issues |
 | --- | --- | --- |
 | [ChatSecure](https://chatsecure.org/) on iOS | Jabber using Bitlbee | none |
-| [ChatSecure](https://guardianproject.info/apps/chatsecure/) (13.0.6 on [Android](https://play.google.com/store/apps/details?id=info.guardianproject.otr.app.im)) | Jabber using Bitlbee | Everything works except SMP. See [#38](https://github.com/mmb/weechat-otr/issues/38) |
+| [ChatSecure](https://guardianproject.info/apps/chatsecure/) (14.0.8 on [Android](https://play.google.com/store/apps/details?id=info.guardianproject.otr.app.im)) | Jabber using Bitlbee | Everything works except SMP. See [#38](https://github.com/mmb/weechat-otr/issues/38) |
 | [Gajim](https://gajim.org/) (0.15.4-1 from [saucy](http://packages.ubuntu.com/saucy/gajim)) | Jabber using Bitlbee | none |
 | [Kopete](http://kde.org/applications/internet/kopete/) (4.8.2-0ubuntu1 from [precise](http://packages.ubuntu.com/precise/kopete)) | Jabber using Bitlbee | none |
 | [mcabber]() (0.10.2-1 from [saucy](http://packages.ubuntu.com/saucy/mcabber)) | Jabber using Bitlbee | none |
