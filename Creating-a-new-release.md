@@ -11,3 +11,5 @@
 - Create release on github
 
 - Update otr.py at http://www.weechat.org/scripts/
+
+- Announce the new release on the otr-dev mailing list when the script makes it into the WeeChat scripts repository.
