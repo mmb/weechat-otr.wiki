@@ -12,4 +12,4 @@
 
 - Send a pull request to https://github.com/weechat/scripts according to the instructions at https://github.com/weechat/scripts/blob/master/Contributing.asciidoc#send-new-release
 
-- Announce the new release on the otr-dev mailing list when the script makes it into the WeeChat scripts repository.
+- After the script makes it into the WeeChat scripts repository, announce the new release on the otr-dev mailing list.
