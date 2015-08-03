@@ -1,4 +1,4 @@
-- Update ChangeLog (based on `git log v1.3.0..HEAD`)
+- Update ChangeLog (based on `git log v1.3.0..HEAD`). Put the most recent changes first (in the same order that git log shows).
 
 - Update SCRIPT_VERSION in weechat_otr.py
 
