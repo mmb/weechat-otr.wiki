@@ -8,7 +8,7 @@ bitlbee can have its own OTR implementation. When bitlbee OTR is set to `opportu
 
 # weechat-otr fails to load
 
-![weechat-otr startup troubleshooting flowchart](https://raw.githubusercontent.com/mmb/weechat-otr/master/doc/startup_troubleshooting.png)
+[![weechat-otr startup troubleshooting flowchart](https://raw.githubusercontent.com/mmb/weechat-otr/master/doc/startup_troubleshooting.png)](https://raw.githubusercontent.com/mmb/weechat-otr/master/doc/startup_troubleshooting.png)
 
 Ask in #weechat-otr on Freenode if you still need help.
 
