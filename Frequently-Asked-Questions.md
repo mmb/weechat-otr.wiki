@@ -8,7 +8,9 @@ bitlbee can have its own OTR implementation. When bitlbee OTR is set to `opportu
 
 # weechat-otr fails to load
 
-Refer to the [startup troubleshooting flowchart](https://raw.githubusercontent.com/mmb/weechat-otr/master/doc/startup_troubleshooting.png). Ask in #weechat-otr on Freenode if you still need help.
+![weechat-otr startup troubleshooting flowchart](https://raw.githubusercontent.com/mmb/weechat-otr/master/doc/startup_troubleshooting.png)
+
+Ask in #weechat-otr on Freenode if you still need help.
 
 # Is it safe to use the same key for different IRC servers?
 
