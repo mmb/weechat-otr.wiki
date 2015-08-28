@@ -1,4 +1,5 @@
 * [OTR session using bitlbee fails to start](#OTR session using bitlbee fails to start)
+* [weechat-otr fails to load](#weechat-otr fails to load)
 
 # OTR session using bitlbee fails to start
 
