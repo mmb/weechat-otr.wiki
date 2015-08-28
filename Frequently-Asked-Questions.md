@@ -1,6 +1,6 @@
 * [OTR session using bitlbee fails to start](#OTR session using bitlbee fails to start)
 * [weechat-otr fails to load](#weechat-otr fails to load)
-* [Is it safe to use the same key for different IRC servers?](#Is it safe to use the same key for different IRC servers?]
+* [Is it safe to use the same key for different IRC servers?](#Is it safe to use the same key for different IRC servers?)
 
 # OTR session using bitlbee fails to start
 
