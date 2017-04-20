@@ -12,6 +12,17 @@
 
 - Send a pull request to https://github.com/weechat/scripts according to the instructions at https://github.com/weechat/scripts/blob/master/Contributing.adoc
 
-- Sign the release and upload the new signature to the S3 bucket: `gpg --detach-sig --armor --output signatures/1.8.0.asc weechat_otr.py`. Add it to the index.html page.
+- Sign the release and upload the new signature to the S3 bucket:
+
+```
+gpg --detach-sig --armor --output signatures/1.9.0.asc weechat_otr.py
+aws s3 cp signatures/1.9.0.asc s3://weechat-otr-signatures
+```
+
+Add the new signature to the index.html page and upload it:
+
+```
+aws s3 cp signatures/index.html s3://weechat-otr-signatures
+```
 
 - After the script makes it into the WeeChat scripts repository, announce the new release on the otr-dev mailing list. Also announce the new release in #weechat-otr on freenode.
