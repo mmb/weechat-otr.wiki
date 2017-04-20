@@ -10,7 +10,7 @@
 
 - Create release on github
 
-- Send a pull request to https://github.com/weechat/scripts according to the instructions at https://github.com/weechat/scripts/blob/master/Contributing.asciidoc#send-new-release
+- Send a pull request to https://github.com/weechat/scripts according to the instructions at https://github.com/weechat/scripts/blob/master/Contributing.adoc
 
 - Sign the release and upload the new signature to the S3 bucket: `gpg --detach-sig --armor --output signatures/1.8.0.asc weechat_otr.py`. Add it to the index.html page.
 
