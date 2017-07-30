@@ -2,6 +2,8 @@
 
 - Update SCRIPT_VERSION in weechat_otr.py
 
+- Use "Release version x.x.x." for the commit message.
+
 - `git tag -a v1.4.0 -m 'Version 1.4.0.'`
 
 - `git push`
