@@ -10,7 +10,7 @@
 
 - `git push --tags`
 
-- Create release on github
+- Create release on GitHub (Draft New Release, select tag, name it x.x.x, leave description empty).
 
 - Send a pull request to https://github.com/weechat/scripts according to the instructions at https://github.com/weechat/scripts/blob/master/Contributing.adoc
 
